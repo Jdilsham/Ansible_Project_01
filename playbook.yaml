@@ -1,0 +1,6 @@
+---
+- name: Basic Linux Server Setup
+  hosts: servers
+  become: true
+  roles:
+    - common
